@@ -34,7 +34,7 @@
 **Precondition**
 Открыта главная страница.
 
-Input Data 
+**Input Data **
 Excel-файл email.xlsx с некорректными адресами электронной почты:
 
 *@.com  
